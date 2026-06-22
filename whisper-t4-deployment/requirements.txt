@@ -1,0 +1,8 @@
+# Python dependencies (already installed in Docker)
+librosa>=0.10.0
+soundfile>=0.12.1
+jiwer>=3.0.0
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+python-multipart>=0.0.6
+aiofiles>=23.0.0
